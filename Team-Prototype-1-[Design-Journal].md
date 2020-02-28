@@ -2,7 +2,7 @@
 
 "*Can a 3D orbital version of the snake game be a viable modern take on this old classic?*"
 
-Coming soon.
+Main idea to be written soon.
 
 \
 **SURVEY FOR PLAYTESTERS**
