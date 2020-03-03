@@ -22,5 +22,5 @@ Coming soon, next Wednesday.
 **CREDITS**
 
 Snake model by ChristineDesigns on SketchFab: https://sketchfab.com/3d-models/snake-75578506d748405fb0fdc6426aa103d7
-
+\
 Other models downloaded as free assets from the Unity Asset Store.
