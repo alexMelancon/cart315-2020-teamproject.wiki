@@ -19,6 +19,11 @@ This first team Prototype was built with the basic idea of fusionning our two ch
 3. All the playtesters found that the prototype was well balanced and executed well the same challenges as its predecessor. Some players proposed new ways of adding challenge, as some found it easy while others died a lot. The said players suggested to add bigger and more intricate environments obstacles to diversify how to the player move in its environment. 
 
 \
+**TEAM DISCUSSION**
+
+To insert
+
+\
 **CREDITS**
 
 Snake model by ChristineDesigns on SketchFab: https://sketchfab.com/3d-models/snake-75578506d748405fb0fdc6426aa103d7
