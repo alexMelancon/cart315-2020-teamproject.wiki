@@ -26,10 +26,10 @@ To insert soon.
 \
 **CREDITS**
 
-Bunny model by Michael Liu on SketchFab: https://sketchfab.com/3d-models/robo-bunny-fe9f77262d854ec99f1da618ce28bde0
+1. Bunny model by Michael Liu on SketchFab: https://sketchfab.com/3d-models/robo-bunny-fe9f77262d854ec99f1da618ce28bde0
 \
-Kart model by KaitlynnC8567 on SketchFab: https://sketchfab.com/3d-models/go-kart-colored-d5843d2513354b7f9c61a74a8e17805e
+2. Kart model by KaitlynnC8567 on SketchFab: https://sketchfab.com/3d-models/go-kart-colored-d5843d2513354b7f9c61a74a8e17805e
 \
-Koopa turtle shell by Anthony Yanez on TurboSquid: https://www.turbosquid.com/FullPreview/Index.cfm/ID/1301668
+3. Koopa turtle shell by Anthony Yanez on TurboSquid: https://www.turbosquid.com/FullPreview/Index.cfm/ID/1301668
 \
 Other models downloaded as free assets from the Unity Asset Store.
