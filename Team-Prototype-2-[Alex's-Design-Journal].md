@@ -2,7 +2,7 @@
 
 "*Can a racing game be successfully integrated into a 3D orbital variant and positively engage players?*"
 
-To write here.
+This second team Prototype was built with different components from our chosen individual prototypes. Again, the Gravity prototype was at the core of this project while for the Snake prototype the color collisions elements were used instead this time. In summary, this prototype is a new take on racing games although with the 3D orbital variant where the player is supposed to race its enemy, a speedy green turtle shell, by passing trough 15 checkpoints. In order to win, the player needs to use wisely the different bonuses each three colored road it give him/her/it or the turtle enemy will win and give a game over to the player. 
 
 \
 **SURVEY FOR PLAYTESTERS**
