@@ -10,6 +10,7 @@ To write here.
 1. Was the camera view an effective way of representing the orbitational modification to this type of racing game? Explain.
 2. Are the placement and fusion of the roads a good alteration of a racing game, considering that the stage is spherical? Give a detailed explanation. 
 3. In this unusual type of racing game, does the environment and the overall decor help in determining the objective and engaging constructively the players?
+
 \
 **PLAYTEST RESULTS**
 
