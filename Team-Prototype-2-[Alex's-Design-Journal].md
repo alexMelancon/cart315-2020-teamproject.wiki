@@ -21,7 +21,7 @@ This second team Prototype was built with different components from our chosen i
 \
 **TEAM DISCUSSION + REFLECTION**
 
-To insert soon.
+As the game prototype as been described at the beginning of this design journal, this prototype is a combination of again, the Gravity and Snake individual prototypes, but with different elements that have been taking than the last team prototype. Nonetheless, the first part was long, with the ideation and creation of customs 3D models roads as well as animate the turtle opponent. Even if the first part was done in time, the end of the semester found its way to give us trouble. As such, the second part of the prototype was done with some minor problems left to be corrected only 4 hours before class, giving us only 15 minutes to patch the prototype in type. Anyhow, with the time in-between playtesting, we happened to patch the problems and have the prototype working in good conditions. In short, the problems were a problem with the roads colliders that interfered with the different color roads power-ups collisions and the speed of the turtle that was way too high to beat it. Still, compared to our previous prototype, the playtesting was not all that much affected by it at least. In the end, the game in itself, seems, to us, to be a successful integration of a 3D orbital racing game variant that engage people in a good but not perfect way. 
 
 \
 **CREDITS**
