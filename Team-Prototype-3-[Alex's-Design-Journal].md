@@ -1,6 +1,6 @@
 **DESIGN QUESTION & MAIN IDEA**
 
-"* ?*"
+"*Can a video game be a decent and entertaining alternative to its physical activity counterpart of origin?*"
 
 To insert.
 
