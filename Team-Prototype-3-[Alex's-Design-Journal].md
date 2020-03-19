@@ -1,8 +1,8 @@
 **DESIGN QUESTION & MAIN IDEA**
 
-"*Would a shooting mechanism in a FPS game be considered intuitive and more realistic if the player has to collect their own ammo from the enemy?*"
+"*Would a shooting mechanism in a shooter game be considered intuitive and more realistic if the player has to fetch their own ammo from the enemy?*"
 
-To insert.
+This third team Prototype was built with different components from our chosen individual prototypes, but with a variance this time. Again, the color collisions elements were used instead, and the Gravity was thrown to the garbage with only the shooting mechanism left to use. In short, this prototype is a new take on shooter games with a twist. However, in this prototype, vaguely resembling Dodge-ball, the player will need to collect one by one its ammunition in the shape of balls coming from the enemy by grabbing them. In order to win, the player needs to grab and shoot 5 times a ball that matches the color the enemy is vulnerable to (view-able in the UI or in the enemy’s eye). If the ball does not match the enemy’s vulnerability color than the ball bounce offs him. In this scenario, the player has only one life, so he/she/it needs to be careful.
 
 \
 **SURVEY FOR PLAYTESTERS**
