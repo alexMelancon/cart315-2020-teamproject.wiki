@@ -1,6 +1,6 @@
 **DESIGN QUESTION & MAIN IDEA**
 
-"*Can a video game be a decent and entertaining alternative to its physical activity counterpart of origin?*"
+"*Would a shooting mechanism in a FPS game be considered intuitive and more realistic if the player has to collect their own ammo from the enemy?*"
 
 To insert.
 
