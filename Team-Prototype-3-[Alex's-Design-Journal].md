@@ -7,16 +7,12 @@ This third team Prototype was built with different components from our chosen in
 \
 **SURVEY FOR PLAYTESTERS**
 
-1. To insert
-2. To insert 
-3. To insert
+https://docs.google.com/forms/d/e/1FAIpQLSe3YzPURX2dNXlKK5XsbpFf8JO0iFp-DVAy4D65dLkjtgs-Ow/viewform?usp=sf_link
 
 \
 **PLAYTEST RESULTS**
 
-1. To insert soon
-2. To insert soon
-3. To insert soon
+To insert
 
 \
 **TEAM DISCUSSION + REFLECTION**
