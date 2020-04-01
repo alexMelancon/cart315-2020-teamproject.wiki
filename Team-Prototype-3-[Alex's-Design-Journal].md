@@ -15,7 +15,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSe3YzPURX2dNXlKK5XsbpFf8JO0iFp-DVAy4D65
 To insert
 
 \
-**TEAM DISCUSSION + REFLECTION**
+**REFLECTION**
 
 To insert
 
