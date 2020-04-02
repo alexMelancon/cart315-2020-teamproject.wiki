@@ -15,9 +15,13 @@ https://docs.google.com/forms/d/e/1FAIpQLSe3YzPURX2dNXlKK5XsbpFf8JO0iFp-DVAy4D65
 https://drive.google.com/open?id=19yDWu3aRu5wBNlPG5fI2xnfHXB6r7IBT
 
 \
-**REFLECTION**
+**TEAM DISCUSSION + REFLECTION**
 
-To insert
+As stated in the main idea, we came up with this third prototype by using different thing than we used before to arrive with something significantly different. Nonetheless, the implementation want way more smoothly than the last two prototypes we did, even if we encountered encroaches anyway. While other prototype was always creating then resolving, this project was mainly creating and having to resolve only three problems, stumbled at the end. The first problem we came up with was metadata folder that was way too big for GitHub and deleting it, even if normally not that important since it gets reconstruct when opening Unity, created problems when Hao imported to do her part. That is why we started to upload it, with the metadata folder not removed on Google Drive as a fail-safe. Secondly, due to previous problem, the vulnerability indicator was not functioning anymore, so we had to repair it. The last problem was when exporting to WebGL. For some reason unknown to us, the vulnerability indicator did not work on WebGL, but in Unity and other Builds like Windows and Mac it is working.
+
+
+In the end, even if overall the playtesters liked this third prototype and having to fetch their ammo, the game was not easy for all of them, even with the instructions. The in-game UI was also confusing for half of the player or did not understand – the same was said about the grabbing mechanism. Still, the game design question is answered positively and seems to be a viable mechanism for a shooter game. Furthermore, this one even if it still is loved more by playtesters than our second one, our first is definitely the best and the one we are going to use for the iterative prototypes.
+
 
 \
 **CREDITS**
