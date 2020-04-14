@@ -1,4 +1,4 @@
-## **Design Question:** "Can a racing game be successfully integrated into a 3D orbital variant and positively engage players?"
+## **Design Question:** "Would a shooting mechanism in a shooter game be considered intuitive and more realistic if the player has to fetch their own ammo from the enemy?"
 
 ### Survey questions: 
 https://docs.google.com/forms/d/e/1FAIpQLSe3YzPURX2dNXlKK5XsbpFf8JO0iFp-DVAy4D65dLkjtgs-Ow/viewform?usp=sf_link
